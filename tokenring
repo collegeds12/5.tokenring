@@ -1,0 +1,33 @@
+package com.mycompany.tokenring;
+
+import java.util.Scanner;
+
+public class TokenRing
+{
+    public static void main(String args[])
+    {
+        Scanner sc = new Scanner(System.in);
+
+        int n, sender;
+
+        System.out.print("Enter number of processes: ");
+        n = sc.nextInt();
+
+        System.out.print("Enter process holding token: ");
+        sender = sc.nextInt();
+
+        System.out.println("\nToken Passing:");
+
+        for(int i = 1; i <= n; i++)
+        {
+            System.out.println("Process " + sender + " has token");
+
+            sender++;
+
+            if(sender > n)
+            {
+                sender = 1;
+            }
+        }
+    }
+}
